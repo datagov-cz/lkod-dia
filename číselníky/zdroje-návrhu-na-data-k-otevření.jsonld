@@ -1,14 +1,14 @@
 {
     "@context": "https://ofn.gov.cz/dcat-ap-cz-otevřená-data/2026-09-23/datová-sada/kontext.jsonld",
-    "iri": "https://data.dia.gov.cz/zdroj/datové-sady/číselníky/zdroje-podnětů-k-otevření-dat",
+    "iri": "https://data.dia.gov.cz/zdroj/datové-sady/číselníky/zdroje-návrhu-na-data-k-otevření",
     "typ": "Datová sada",
     "název": {
-        "cs": "Číselník zdrojů podnětů k otevření dat",
-        "en": "Codelist of sources of requests for opening data"
+        "cs": "Číselník zdrojů návrhu k otevření dat",
+        "en": "Codelist of sources of suggestions for opening data"
     },
     "popis": {
-        "cs": "Číselník obsahuje zdroje podnětů k otevření dat",
-        "en": "The codelist contains sources of requests for opening data"
+        "cs": "Číselník obsahuje zdroje návrhu k otevření dat",
+        "en": "The codelist contains sources of suggestions for opening data"
     },
     "prvek_rúian": [
         "https://linked.cuzk.cz/resource/ruian/stat/1"
@@ -20,20 +20,20 @@
     ],
     "klíčové_slovo": {
         "cs": [
-            "podnět",
+            "návrh",
             "číselník",
             "otevírání dat",
             "otevřená data"
         ],
         "en": [
             "codelist",
-            "request",
+            "suggestion",
             "opening data",
             "open data"
         ]
     },
     "periodicita_aktualizace": "http://publications.europa.eu/resource/authority/frequency/IRREG",
-    "dokumentace": "https://data.dia.gov.cz/soubory/číselníky/zdroje-podnětů-k-otevření-dat.html",
+    "dokumentace": "https://data.dia.gov.cz/soubory/číselníky/zdroje-návrhu-na-data-k-otevření.html",
     "téma": [
         "http://publications.europa.eu/resource/authority/data-theme/GOVE"
     ],
@@ -53,13 +53,13 @@
     "distribuce": [
         {
             "typ": "Distribuce",
-            "iri": "https://data.dia.gov.cz/zdroj/datové-sady/číselníky/zdroje-podnětů-k-otevření-dat/distribuce/1",
+            "iri": "https://data.dia.gov.cz/zdroj/datové-sady/číselníky/zdroje-návrhu-na-data-k-otevření/distribuce/1",
             "název": {
                 "cs": "Číselník v RDF Turtle",
                 "en": "Codelist in RDF Turtle"
             },
-            "soubor_ke_stažení": "https://data.dia.gov.cz/soubory/číselníky/zdroje-podnětů-k-otevření-dat.ttl",
-            "přístupové_url": "https://data.dia.gov.cz/soubory/číselníky/zdroje-podnětů-k-otevření-dat.ttl",
+            "soubor_ke_stažení": "https://data.dia.gov.cz/soubory/číselníky/zdroje-návrhu-na-data-k-otevření.ttl",
+            "přístupové_url": "https://data.dia.gov.cz/soubory/číselníky/zdroje-návrhu-na-data-k-otevření.ttl",
             "typ_média": "http://www.iana.org/assignments/media-types/text/turtle",
             "formát": "http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE",
             "podmínky_užití": {
@@ -75,7 +75,7 @@
         },
         {
             "typ": "Distribuce",
-            "iri": "https://data.dia.gov.cz/zdroj/datové-sady/číselníky/zdroje-podnětů-k-otevření-dat/distribuce/2",
+            "iri": "https://data.dia.gov.cz/zdroj/datové-sady/číselníky/zdroje-návrhu-na-data-k-otevření/distribuce/2",
             "název": {
                 "cs": "SPARQL Endpoint",
                 "en": "SPARQL Endpoint"
@@ -88,12 +88,12 @@
                 ],
                 "přístupový_bod": "https://data.dia.gov.cz/sparql",
                 "popis_přístupového_bodu": "https://data.dia.gov.cz/sparql",
-                "iri": "https://data.dia.gov.cz/zdroj/datové-sady/číselníky/zdroje-podnětů-k-otevření-dat/distribuce/2/přístupová-služba",
+                "iri": "https://data.dia.gov.cz/zdroj/datové-sady/číselníky/zdroje-návrhu-na-data-k-otevření/distribuce/2/přístupová-služba",
                 "název": {
                     "cs": "SPARQL Endpoint",
                     "en": "SPARQL Endpoint"
                 },
-                "poskytuje_datovou_sadu": "https://data.dia.gov.cz/zdroj/datové-sady/číselníky/zdroje-podnětů-k-otevření-dat",
+                "poskytuje_datovou_sadu": "https://data.dia.gov.cz/zdroj/datové-sady/číselníky/zdroje-návrhu-na-data-k-otevření",
                 "právní_předpis": [
                     "https://www.e-sbirka.cz/eli/cz/sb/1999/106/2025-08-19"
                 ]
@@ -111,13 +111,13 @@
         },
         {
             "typ": "Distribuce",
-            "iri": "https://data.dia.gov.cz/zdroj/datové-sady/číselníky/zdroje-podnětů-k-otevření-dat/distribuce/3",
+            "iri": "https://data.dia.gov.cz/zdroj/datové-sady/číselníky/zdroje-návrhu-na-data-k-otevření/distribuce/3",
             "název": {
                 "cs": "Číselník v JSON-LD",
                 "en": "Codelist in JSON-LD"
             },
-            "soubor_ke_stažení": "https://data.dia.gov.cz/soubory/číselníky/zdroje-podnětů-k-otevření-dat.jsonld",
-            "přístupové_url": "https://data.dia.gov.cz/soubory/číselníky/zdroje-podnětů-k-otevření-dat.jsonld",
+            "soubor_ke_stažení": "https://data.dia.gov.cz/soubory/číselníky/zdroje-návrhu-na-data-k-otevření.jsonld",
+            "přístupové_url": "https://data.dia.gov.cz/soubory/číselníky/zdroje-návrhu-na-data-k-otevření.jsonld",
             "typ_média": "http://www.iana.org/assignments/media-types/application/ld+json",
             "formát": "http://publications.europa.eu/resource/authority/file-type/JSON_LD",
             "schéma": "https://ofn.gov.cz/číselníky/2022-02-08/schémata/json-ld/číselník.json",
@@ -134,16 +134,16 @@
         },
         {
             "typ": "Distribuce",
-            "iri": "https://data.dia.gov.cz/zdroj/datové-sady/číselníky/zdroje-podnětů-k-otevření-dat/distribuce/4",
+            "iri": "https://data.dia.gov.cz/zdroj/datové-sady/číselníky/zdroje-návrhu-na-data-k-otevření/distribuce/4",
             "název": {
                 "cs": "Číselník v CSV",
                 "en": "Codelist in CSV"
             },
-            "soubor_ke_stažení": "https://data.dia.gov.cz/soubory/číselníky/zdroje-podnětů-k-otevření-dat.csv",
-            "přístupové_url": "https://data.dia.gov.cz/soubory/číselníky/zdroje-podnětů-k-otevření-dat.csv",
+            "soubor_ke_stažení": "https://data.dia.gov.cz/soubory/číselníky/zdroje-návrhu-na-data-k-otevření.csv",
+            "přístupové_url": "https://data.dia.gov.cz/soubory/číselníky/zdroje-návrhu-na-data-k-otevření.csv",
             "typ_média": "http://www.iana.org/assignments/media-types/text/csv",
             "formát": "http://publications.europa.eu/resource/authority/file-type/CSV",
-            "schéma": "https://data.dia.gov.cz/soubory/číselníky/zdroje-podnětů-k-otevření-dat.csv-metadata.json",
+            "schéma": "https://data.dia.gov.cz/soubory/číselníky/zdroje-návrhu-na-data-k-otevření.csv-metadata.json",
             "podmínky_užití": {
                 "typ": "Specifikace podmínek užití",
                 "autorské_dílo": "https://data.gov.cz/podmínky-užití/neobsahuje-autorská-díla/",
@@ -157,13 +157,13 @@
         },
         {
             "typ": "Distribuce",
-            "iri": "https://data.dia.gov.cz/zdroj/datové-sady/číselníky/zdroje-podnětů-k-otevření-dat/distribuce/5",
+            "iri": "https://data.dia.gov.cz/zdroj/datové-sady/číselníky/zdroje-návrhu-na-data-k-otevření/distribuce/5",
             "název": {
                 "cs": "Číselník v HTML+RDFa",
                 "en": "Codelist in HTML+RDFa"
             },
-            "soubor_ke_stažení": "https://data.dia.gov.cz/soubory/číselníky/zdroje-podnětů-k-otevření-dat.html",
-            "přístupové_url": "https://data.dia.gov.cz/soubory/číselníky/zdroje-podnětů-k-otevření-dat.html",
+            "soubor_ke_stažení": "https://data.dia.gov.cz/soubory/číselníky/zdroje-návrhu-na-data-k-otevření.html",
+            "přístupové_url": "https://data.dia.gov.cz/soubory/číselníky/zdroje-návrhu-na-data-k-otevření.html",
             "typ_média": "http://www.iana.org/assignments/media-types/text/html",
             "formát": "http://publications.europa.eu/resource/authority/file-type/RDFA",
             "podmínky_užití": {
@@ -179,13 +179,13 @@
         },
         {
             "typ": "Distribuce",
-            "iri": "https://data.dia.gov.cz/zdroj/datové-sady/číselníky/zdroje-podnětů-k-otevření-dat/distribuce/6",
+            "iri": "https://data.dia.gov.cz/zdroj/datové-sady/číselníky/zdroje-návrhu-na-data-k-otevření/distribuce/6",
             "název": {
                 "cs": "Číselník v RDF TriG",
                 "en": "Codelist in RDF TriG"
             },
-            "soubor_ke_stažení": "https://data.dia.gov.cz/soubory/číselníky/zdroje-podnětů-k-otevření-dat.trig",
-            "přístupové_url": "https://data.dia.gov.cz/soubory/číselníky/zdroje-podnětů-k-otevření-dat.trig",
+            "soubor_ke_stažení": "https://data.dia.gov.cz/soubory/číselníky/zdroje-návrhu-na-data-k-otevření.trig",
+            "přístupové_url": "https://data.dia.gov.cz/soubory/číselníky/zdroje-návrhu-na-data-k-otevření.trig",
             "typ_média": "http://www.iana.org/assignments/media-types/application/trig",
             "formát": "http://publications.europa.eu/resource/authority/file-type/RDF_TRIG",
             "podmínky_užití": {
@@ -201,13 +201,13 @@
         },
         {
             "typ": "Distribuce",
-            "iri": "https://data.dia.gov.cz/zdroj/datové-sady/číselníky/zdroje-podnětů-k-otevření-dat/distribuce/7",
+            "iri": "https://data.dia.gov.cz/zdroj/datové-sady/číselníky/zdroje-návrhu-na-data-k-otevření/distribuce/7",
             "název": {
                 "cs": "Číselník v RDF N-Triples",
                 "en": "Codelist in RDF N-Triples"
             },
-            "soubor_ke_stažení": "https://data.dia.gov.cz/soubory/číselníky/zdroje-podnětů-k-otevření-dat.nt",
-            "přístupové_url": "https://data.dia.gov.cz/soubory/číselníky/zdroje-podnětů-k-otevření-dat.nt",
+            "soubor_ke_stažení": "https://data.dia.gov.cz/soubory/číselníky/zdroje-návrhu-na-data-k-otevření.nt",
+            "přístupové_url": "https://data.dia.gov.cz/soubory/číselníky/zdroje-návrhu-na-data-k-otevření.nt",
             "typ_média": "http://www.iana.org/assignments/media-types/application/n-triples",
             "formát": "http://publications.europa.eu/resource/authority/file-type/RDF_N_TRIPLES",
             "podmínky_užití": {
@@ -223,13 +223,13 @@
         },
         {
             "typ": "Distribuce",
-            "iri": "https://data.dia.gov.cz/zdroj/datové-sady/číselníky/zdroje-podnětů-k-otevření-dat/distribuce/8",
+            "iri": "https://data.dia.gov.cz/zdroj/datové-sady/číselníky/zdroje-návrhu-na-data-k-otevření/distribuce/8",
             "název": {
                 "cs": "Číselník v RDF N-Quads",
                 "en": "Codelist in RDF N-Quads"
             },
-            "soubor_ke_stažení": "https://data.dia.gov.cz/soubory/číselníky/zdroje-podnětů-k-otevření-dat.nq",
-            "přístupové_url": "https://data.dia.gov.cz/soubory/číselníky/zdroje-podnětů-k-otevření-dat.nq",
+            "soubor_ke_stažení": "https://data.dia.gov.cz/soubory/číselníky/zdroje-návrhu-na-data-k-otevření.nq",
+            "přístupové_url": "https://data.dia.gov.cz/soubory/číselníky/zdroje-návrhu-na-data-k-otevření.nq",
             "typ_média": "http://www.iana.org/assignments/media-types/application/n-quads",
             "formát": "http://publications.europa.eu/resource/authority/file-type/RDF_N_QUADS",
             "podmínky_užití": {
@@ -245,13 +245,13 @@
         },
         {
             "typ": "Distribuce",
-            "iri": "https://data.dia.gov.cz/zdroj/datové-sady/číselníky/zdroje-podnětů-k-otevření-dat/distribuce/9",
+            "iri": "https://data.dia.gov.cz/zdroj/datové-sady/číselníky/zdroje-návrhu-na-data-k-otevření/distribuce/9",
             "název": {
                 "cs": "Číselník v RDF/XML",
                 "en": "Codelist in RDF/XML"
             },
-            "soubor_ke_stažení": "https://data.dia.gov.cz/soubory/číselníky/zdroje-podnětů-k-otevření-dat.rdf",
-            "přístupové_url": "https://data.dia.gov.cz/soubory/číselníky/zdroje-podnětů-k-otevření-dat.rdf",
+            "soubor_ke_stažení": "https://data.dia.gov.cz/soubory/číselníky/zdroje-návrhu-na-data-k-otevření.rdf",
+            "přístupové_url": "https://data.dia.gov.cz/soubory/číselníky/zdroje-návrhu-na-data-k-otevření.rdf",
             "typ_média": "http://www.iana.org/assignments/media-types/application/rdf+xml",
             "formát": "http://publications.europa.eu/resource/authority/file-type/RDF_XML",
             "podmínky_užití": {
