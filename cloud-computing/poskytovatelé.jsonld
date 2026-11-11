@@ -19,7 +19,7 @@
     ]
   },
   "periodicita_aktualizace": "http://publications.europa.eu/resource/authority/frequency/CONT",
-  "dokumentace": "https://iscc.gov.cz/opendata",
+  "dokumentace": "https://iscc.gov.cz/opendata/poskytovatele",
   "téma": [
     "http://publications.europa.eu/resource/authority/data-theme/GOVE"
   ],
