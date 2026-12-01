@@ -1,0 +1,64 @@
+{
+  "@context": "https://ofn.gov.cz/dcat-ap-cz-otevřená-data/2026-09-23/datová-sada/kontext.jsonld",
+  "iri": "https://data.gov.cz/zdroj/datové-sady/17651921/f5313b1df9a1f6209edf2ebecd906f93",
+  "typ": "Datová sada",
+  "název": {
+    "cs": "Využívané služby cloud computingu"
+  },
+  "popis": {
+    "cs": "Seznam využívaného cloud computingu ze strany orgánů veřejné správy"
+  },
+  "prvek_rúian": [
+    "https://linked.cuzk.cz/resource/ruian/stat/1"
+  ],
+  "klíčové_slovo": {
+    "cs": [
+      "cloud computing",
+      "katalog cloud computingu",
+      "využívané služby",
+      "seznam využívaných služeb"
+    ]
+  },
+  "periodicita_aktualizace": "http://publications.europa.eu/resource/authority/frequency/DAILY",
+  "dokumentace": "https://iscc.gov.cz/opendata/vyuzivane",
+  "téma": [
+    "http://publications.europa.eu/resource/authority/data-theme/GOVE"
+  ],
+  "právní_předpis": [
+    "http://data.europa.eu/eli/dir/2019/1024/oj",
+    "https://www.e-sbirka.cz/eli/cz/sb/1999/106/2025-08-19",
+    "https://www.e-sbirka.cz/eli/cz/sb/1999/106/2025-08-19/dokument/norma/cast_1/par_5a/odst_1"
+  ],
+  "koncept_euroVoc": [
+    "http://eurovoc.europa.eu/c_433922a6"
+  ],
+  "kontaktní_bod": {
+    "typ": "Organizace",
+    "jméno": {
+      "cs": "Helena Ulrychová"
+    },
+    "e-mail": "mailto:helena.ulrychova@dia.gov.cz"
+  },
+  "poskytovatel": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/orgán-veřejné-moci/17651921",
+  "distribuce": [
+    {
+      "typ": "Distribuce",
+      "právní_předpis": [
+        "https://www.e-sbirka.cz/eli/cz/sb/1999/106/2025-08-19"
+      ],
+      "iri": "https://data.gov.cz/zdroj/datové-sady/17651921/f5313b1df9a1f6209edf2ebecd906f93/distribuce/0",
+      "podmínky_užití": {
+        "typ": "Specifikace podmínek užití",
+        "autorské_dílo": "https://data.gov.cz/podmínky-užití/neobsahuje-autorská-díla/",
+        "databáze_jako_autorské_dílo": "https://data.gov.cz/podmínky-užití/není-autorskoprávně-chráněnou-databází/",
+        "databáze_chráněná_zvláštními_právy": "https://data.gov.cz/podmínky-užití/není-chráněna-zvláštním-právem-pořizovatele-databáze/",
+        "osobní_údaje": "https://data.gov.cz/podmínky-užití/neobsahuje-osobní-údaje/"
+      },
+      "soubor_ke_stažení": "https://iscc.gov.cz/Opendata/vyuzivane?format=json",
+      "přístupové_url": "https://iscc.gov.cz/Opendata/vyuzivane?format=json",
+      "typ_média": "http://www.iana.org/assignments/media-types/application/json",
+      "formát": "http://publications.europa.eu/resource/authority/file-type/JSON",
+      "schéma": "https://iscc.gov.cz/dia/iscc/Opendata/openapi.json"
+    }
+  ]
+}
