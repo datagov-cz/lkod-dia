@@ -53,8 +53,8 @@
         "databáze_chráněná_zvláštními_právy": "https://data.gov.cz/podmínky-užití/není-chráněna-zvláštním-právem-pořizovatele-databáze/",
         "osobní_údaje": "https://data.gov.cz/podmínky-užití/neobsahuje-osobní-údaje/"
       },
-      "soubor_ke_stažení": "https://iscc.gov.cz/Opendata/nabizene?format=json",
-      "přístupové_url": "https://iscc.gov.cz/Opendata/nabizene?format=json",
+      "soubor_ke_stažení": "https://iscc.gov.cz/dia/iscc/Opendata/nabizene?format=json",
+      "přístupové_url": "https://iscc.gov.cz/dia/iscc/Opendata/nabizene?format=json",
       "typ_média": "http://www.iana.org/assignments/media-types/application/json",
       "formát": "http://publications.europa.eu/resource/authority/file-type/JSON",
       "schéma": "https://iscc.gov.cz/dia/iscc/Opendata/openapi.json"
