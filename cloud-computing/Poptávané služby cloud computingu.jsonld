@@ -54,7 +54,7 @@
       "přístupové_url": "https://iscc.gov.cz/dia/iscc/Opendata/poptavane?format=json",
       "typ_média": "http://www.iana.org/assignments/media-types/application/json",
       "formát": "http://publications.europa.eu/resource/authority/file-type/JSON",
-      "schéma": "https://iscc.gov.cz/Opendata/Opendata/openapi.json"
+      "schéma": "https://iscc.gov.cz/dia/iscc/Opendata/openapi.json"
     }
   ]
 }
