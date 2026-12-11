@@ -28,7 +28,8 @@
         "http://eurovoc.europa.eu/438"
     ],
     "specifikace": [
-        "https://ofn.gov.cz/slovníky/draft/"
+        "https://ofn.gov.cz/slovníky/2026-02-26/",
+        "https://ofn.gov.cz/slovníky/"
     ],
     "kontaktní_bod": {},
     "poskytovatel": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/orgán-veřejné-moci/17651921",
@@ -46,7 +47,8 @@
             "soubor_ke_stažení": "https://datagov-cz.github.io/slovniky-ofn/příkladový-slovník-z-metodiky-popisu-dat.ttl",
             "přístupové_url": "https://datagov-cz.github.io/slovniky-ofn/příkladový-slovník-z-metodiky-popisu-dat.ttl",
             "typ_média": "http://www.iana.org/assignments/media-types/text/turtle",
-            "formát": "http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE"
+            "formát": "http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE",
+            "schéma": "https://ofn.gov.cz/slovníky/2026-02-26/kompletní/schéma.json"
         }
     ]
 }

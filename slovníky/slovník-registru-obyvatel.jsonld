@@ -1,0 +1,64 @@
+{
+    "@context": "https://ofn.gov.cz/dcat-ap-cz-rozhraní-katalogů-otevřených-dat/2024-05-28/kontexty/rozhraní-katalogů-otevřených-dat.jsonld",
+    "iri": "https://data.dia.gov.cz/zdroj/datové-sady/slovníky/slovník-registru-obyvatel",
+    "typ": "Datová sada",
+    "název": {
+        "cs": "Základní registr - registr obyvatel"
+    },
+    "popis": {
+        "cs": "Datový slovník základního registru obyvatel popisuje pojmy související s fyzickými osobami vedenými v registru a jejich referenčními údaji."
+    },
+    "prvek_rúian": [
+        "https://linked.cuzk.cz/resource/ruian/stat/1"
+    ],
+    "geografické_území": [],
+    "prostorové_pokrytí": [],
+    "klíčové_slovo": {
+        "cs": [
+            "slovník",
+            "registr obyvatel",
+            "základní registry",
+            "referenční údaje",
+            "veřejná správa"
+        ],
+        "en": []
+    },
+    "periodicita_aktualizace": "http://publications.europa.eu/resource/authority/frequency/AS_NEEDED",
+    "téma": [
+        "http://publications.europa.eu/resource/authority/data-theme/GOVE",
+        "http://publications.europa.eu/resource/authority/data-theme/SOCI"
+    ],
+    "koncept_euroVoc": [
+        "http://eurovoc.europa.eu/438"
+    ],
+    "specifikace": [
+        "https://ofn.gov.cz/slovníky/2026-02-26/",
+        "https://ofn.gov.cz/slovníky/"
+    ],
+    "kontaktní_bod": {
+        "typ": "Organizace",
+        "jméno": {
+            "cs": "Kontakt pro otevřená data"
+        },
+        "e-mail": "mailto:otevrenadata@dia.gov.cz"
+    },
+    "poskytovatel": "https://rpp-opendata.egon.gov.cz/odrpp/zdroj/orgán-veřejné-moci/17651921",
+    "distribuce": [
+        {
+            "typ": "Distribuce",
+            "iri": "https://data.dia.gov.cz/zdroj/datové-sady/slovníky/slovník-registru-obyvatel/distribuce/0",
+            "podmínky_užití": {
+                "typ": "Specifikace podmínek užití",
+                "autorské_dílo": "https://data.gov.cz/podmínky-užití/neobsahuje-autorská-díla/",
+                "databáze_jako_autorské_dílo": "https://data.gov.cz/podmínky-užití/není-autorskoprávně-chráněnou-databází/",
+                "databáze_chráněná_zvláštními_právy": "https://data.gov.cz/podmínky-užití/není-chráněna-zvláštním-právem-pořizovatele-databáze/",
+                "osobní_údaje": "https://data.gov.cz/podmínky-užití/neobsahuje-osobní-údaje/"
+            },
+            "soubor_ke_stažení": "https://datagov-cz.github.io/slovniky-ofn/Základní-registr---registr-obyvatel.jsonld",
+            "přístupové_url": "https://datagov-cz.github.io/slovniky-ofn/Základní-registr---registr-obyvatel.jsonld",
+            "typ_média": "http://www.iana.org/assignments/media-types/application/ld+json",
+            "formát": "http://publications.europa.eu/resource/authority/file-type/JSON_LD",
+            "schéma": "https://ofn.gov.cz/slovníky/2026-02-26/kompletní/schéma.json"
+        }
+    ]
+}

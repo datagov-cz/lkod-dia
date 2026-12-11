@@ -56,7 +56,8 @@
             "soubor_ke_stažení": "https://datagov-cz.github.io/slovniky-ofn/terminologický-slovník.ttl",
             "přístupové_url": "https://datagov-cz.github.io/slovniky-ofn/terminologický-slovník.ttl",
             "typ_média": "http://www.iana.org/assignments/media-types/text/turtle",
-            "formát": "http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE"
+            "formát": "http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE",
+            "schéma": "https://ofn.gov.cz/slovníky/2026-02-26/kompletní/schéma.json"
         }
     ]
 }
