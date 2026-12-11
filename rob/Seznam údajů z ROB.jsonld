@@ -1,0 +1,203 @@
+{
+  "@context": "https://ofn.gov.cz/dcat-ap-cz-datová-rozhraní/2026-09-23/datová-sada/kontext.jsonld",
+  "iri": "https://data.dia.gov.cz/seznam-údajů-z-rob",
+  "typ": [
+    "Datová sada",
+    "Datová sada SSP"
+  ],
+  "název": {
+    "cs": "Seznam údajů z ROB"
+  },
+  "popis": {
+    "cs": "Sada údajů vydávaných z Registru obyvatel službami ISZR."
+  },
+  "klíčové_slovo": {
+    "cs": [
+      "Registr obyvatel",
+      "ROB",
+      "Fyzická osoba",
+      "občan"
+    ]
+  },
+  "téma": [
+    "témata:GOVE",
+    "témata:SOCI"
+  ],
+  "právní_předpis": [
+    "https://www.e-sbirka.cz/eli/cz/sb/2026/60/2026-05-27"
+  ],
+  "je_zahrnuta_v_isvs": "isvs:8101",
+  "týká_se_pojmu": [
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/fyzická-osoba-vedená-v-registru-obyvatel",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/jméno-popřípadě-jména",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/příjmení",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/rodné-příjmení",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/státní-občan-české-republiky",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/pohlaví",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/doručovací-adresa",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/trvalý-pobyt",
+    "https://slovník.gov.cz/legislativní/sbírka/111/2009/pojem/adresní-místo",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/adresa-bez-vazby-na-ruian",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/datum-narození",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/místo-narození-v-zahraničí",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/datum-úmrtí",
+    "https://slovník.gov.cz/datový/vfr-1.8.0/pojem/okres",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/místo-úmrtí-v-zahraničí",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/stát",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/datum-nabytí-právní-moci-prohlášení-za-mrtvého",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/státní-občanství",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/rodinný-stav-nebo-registrované-partnerství",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/identifikační-doklad",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/číslo-identifikačního-dokladu",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/datum-skončení-platnosti-identifikačního-dokladu",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/datová-schránka",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/identifikátor-datové-schránky",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/typ-datové-schránky",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/telefonní-číslo",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/adresa-elektronické-pošty",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/kvalifikovaný-certifikát-pro-elektronický-podpis",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/sériové-číslo-kvalifikovaného-certifikátu",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/vydavatel-kvalifikovaného-certifikátu",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/platnost-kvalifikovaného-certifikátu",
+    "https://slovník.gov.cz/datový/vfr-1.8.0/pojem/obec",
+    "https://slovník.gov.cz/datový/vfr-1.8.0/pojem/městský-obvod-v-praze",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/druh-identifikačního-dokladu",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/omezení-svéprávnosti",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/položka-číselníku",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/je-položkou-číselníku-pohlaví",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-pohlaví",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/je-na-adresním-místě",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/je-adresním-místem-na-území-čr",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-doručovací-adresu",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-trvalý-pobyt",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/je-poštovní-přihrádkou-nebo-dodávací-schránkou",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/je-adresou-v-zahraničí",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-místo-narození-v-čr-v-okresu",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-místo-úmrtí-v-okrese",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/je-položkou-číselníku-států",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-stát-úmrtí",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-stát-narození",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-státní-občanství",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/je-občanstvím-státu",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/je-položkou-číselníku-rodinných-stavů-a-registrovaného-partnerství",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-rodinný-stav-nebo-registrované-partnerství",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-identifikační-doklad",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-datovou-schránku",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-kvalifikovaný-certifikát-pro-elektronický-podpis",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-místo-narození",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-místo-úmrtí",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-místo-úmrtí-v-obvodu-prahy",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-místo-narození-v-obvodu-prahy",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/má-druh-identifikačního-dokladu",
+    "https://slovník.gov.cz/základní-registr-registr-obyvatel/pojem/je-položkou-číselníku-druhů-identifikačního-dokladu"
+  ],
+  "kontaktní_bod": {
+    "typ": "Organizace",
+    "jméno": {
+      "cs": "Kontaktní e-mail ROB"
+    },
+    "e-mail": "mailto:rob@dia.gov.cz"
+  },
+  "poskytovatel": "ovm:17651921",
+  "distribuce": [
+    {
+      "typ": [
+        "Distribuce",
+        "Datové rozhraní"
+      ],
+      "právní_předpis": [
+        "https://www.e-sbirka.cz/eli/cz/sb/2026/60/2026-05-27"
+      ],
+      "podmínky_užití": {
+        "typ": "Specifikace podmínek užití",
+        "autorské_dílo": "https://data.gov.cz/podmínky-užití/neobsahuje-autorská-díla/",
+        "databáze_jako_autorské_dílo": "https://data.gov.cz/podmínky-užití/není-autorskoprávně-chráněnou-databází/",
+        "databáze_chráněná_zvláštními_právy": "https://data.gov.cz/podmínky-užití/není-chráněna-zvláštním-právem-pořizovatele-databáze/",
+        "osobní_údaje": "https://data.gov.cz/podmínky-užití/obsahuje-osobní-údaje/"
+      },
+      "iri": "https://data.dia.gov.cz/seznam-údajů-z-rob/datová-rozhraní/1",
+      "název": {
+        "cs": "Služba základních registrů E276 – robCtiAifo2"
+      },
+      "přístupové_url": "https://iszr.cms2.cz",
+      "přístupová_služba": {
+        "typ": "Datová služba",
+        "přístupový_bod": "https://iszr.cms2.cz",
+        "popis_přístupového_bodu": "https://registry.gov.cz/media/3695/download/DIA_popis_eGON_slu%C5%BEeb_E276_robCtiAifo2_v1.pdf",
+        "název": {
+          "cs": "Služba základních registrů E276 – robCtiAifo2"
+        },
+        "právní_předpis": [
+          "https://www.e-sbirka.cz/eli/cz/sb/2026/60/2026-05-27"
+        ],
+        "iri": "https://data.dia.gov.cz/seznam-údajů-z-rob/datová-rozhraní/1/služba/1"
+      }
+    },
+    {
+      "typ": [
+        "Distribuce",
+        "Datové rozhraní"
+      ],
+      "právní_předpis": [
+        "https://www.e-sbirka.cz/eli/cz/sb/2026/60/2026-05-27"
+      ],
+      "podmínky_užití": {
+        "typ": "Specifikace podmínek užití",
+        "autorské_dílo": "https://data.gov.cz/podmínky-užití/neobsahuje-autorská-díla/",
+        "databáze_jako_autorské_dílo": "https://data.gov.cz/podmínky-užití/není-autorskoprávně-chráněnou-databází/",
+        "databáze_chráněná_zvláštními_právy": "https://data.gov.cz/podmínky-užití/není-chráněna-zvláštním-právem-pořizovatele-databáze/",
+        "osobní_údaje": "https://data.gov.cz/podmínky-užití/obsahuje-osobní-údaje/"
+      },
+      "iri": "https://data.dia.gov.cz/seznam-údajů-z-rob/datová-rozhraní/2",
+      "název": {
+        "cs": "Služba základních registrů E277 – robCtiHromadneAifo2"
+      },
+      "přístupové_url": "https://iszr.cms2.cz",
+      "přístupová_služba": {
+        "typ": "Datová služba",
+        "přístupový_bod": "https://iszr.cms2.cz",
+        "popis_přístupového_bodu": "https://registry.gov.cz/media/3693/download/DIA_popis_eGON_slu%C5%BEeb_E277_robCtiHromadneAifo2_v1.pdf?v=1",
+        "název": {
+          "cs": "Služba základních registrů E277 – robCtiHromadneAifo2"
+        },
+        "právní_předpis": [
+          "https://www.e-sbirka.cz/eli/cz/sb/2026/60/2026-05-27"
+        ],
+        "iri": "https://data.dia.gov.cz/seznam-údajů-z-rob/datová-rozhraní/2/služba/1"
+      }
+    },
+    {
+      "typ": [
+        "Distribuce",
+        "Datové rozhraní"
+      ],
+      "právní_předpis": [
+        "https://www.e-sbirka.cz/eli/cz/sb/2026/60/2026-05-27"
+      ],
+      "podmínky_užití": {
+        "typ": "Specifikace podmínek užití",
+        "autorské_dílo": "https://data.gov.cz/podmínky-užití/neobsahuje-autorská-díla/",
+        "databáze_jako_autorské_dílo": "https://data.gov.cz/podmínky-užití/není-autorskoprávně-chráněnou-databází/",
+        "databáze_chráněná_zvláštními_právy": "https://data.gov.cz/podmínky-užití/není-chráněna-zvláštním-právem-pořizovatele-databáze/",
+        "osobní_údaje": "https://data.gov.cz/podmínky-užití/obsahuje-osobní-údaje/"
+      },
+      "iri": "https://data.dia.gov.cz/seznam-údajů-z-rob/datová-rozhraní/3",
+      "název": {
+        "cs": "Služba základních registrů E278 – robCtiPodleUdaju2"
+      },
+      "přístupové_url": "https://iszr.cms2.cz",
+      "přístupová_služba": {
+        "typ": "Datová služba",
+        "přístupový_bod": "https://iszr.cms2.cz",
+        "popis_přístupového_bodu": "https://registry.gov.cz/media/3696/download/DIA_popis_eGON_slu%C5%BEeb_E278_robCtiPodleUdaju2_v1.pdf?v=1",
+        "název": {
+          "cs": "Služba základních registrů E278 – robCtiPodleUdaju2"
+        },
+        "právní_předpis": [
+          "https://www.e-sbirka.cz/eli/cz/sb/2026/60/2026-05-27"
+        ],
+        "iri": "https://data.dia.gov.cz/seznam-údajů-z-rob/datová-rozhraní/3/služba/1"
+      }
+    }
+  ]
+}
